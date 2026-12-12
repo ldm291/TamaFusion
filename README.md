@@ -1,2 +1,2 @@
 # TamaFusion
-Emu run any tamagotchi 
+Run any tamagotchi 
